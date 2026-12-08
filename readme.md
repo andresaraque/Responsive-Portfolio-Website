@@ -1,8 +1,15 @@
 # Responsive Portfolio Website
 
+> **Deprecated.** This static HTML/CSS/JS portfolio is no longer the live site.
+>
+> The current portfolio is **[andresaraque/portfolio-web](https://github.com/andresaraque/portfolio-web)** (Next.js), deployed at **[https://araqueandres.com](https://araqueandres.com)**.
+>
+> This repository is kept for reference and rollback only.
+
 This repository contains a personal portfolio website that showcases my projects, skills, and experiences. The site is built using HTML, CSS, and JavaScript, and it is based on the original project [Responsive-Portfolio-Website](https://github.com/sefyudem/Responsive-Portfolio-Website) by [Sefyudem](https://github.com/sefyudem).
 
-- [View web page here](https://araqueandres.com)
+- Live site (v2): [https://araqueandres.com](https://araqueandres.com)
+- Successor repo: [andresaraque/portfolio-web](https://github.com/andresaraque/portfolio-web)
 
 ## 📂 Project Structure
 
